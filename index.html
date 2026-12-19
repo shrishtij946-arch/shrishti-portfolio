@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shrishti Jain | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Portfolio.</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle" class="theme-btn">🌙 Dark</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Shrishti Jain</span></h1>
+            <h3>I am a <span id="typing-text" style="color: #38bdf8;"></span></h3>
+            <p>I build clean, responsive, and user-friendly websites using HTML, CSS & JavaScript. Actively looking for internships and entry-level developer roles.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View Projects</a>
+                <a href="#contact" class="btn secondary-btn">Hire Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <p>I have completed my Polytechnic Diploma in Computer Science & Engineering (CSE) and am passionate about software development. I enjoy turning ideas into real web applications and continuously learning modern web technologies.</p>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Polytechnic Diploma in CSE</h3>
+                <p><strong>Computer Science & Engineering</strong> | Completed</p>
+                <p>Learned core programming, web development fundamentals, database management, and networking.</p>
+            </div>
+            <div class="project-card">
+                <h3>Higher Secondary (10th / 12th)</h3>
+                <p><strong>MP Board</strong></p>
+                <p>Built a strong foundation in mathematics and science.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">HTML5</div>
+            <div class="skill-card">CSS3 (Flexbox & Grid)</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">C / C++</div>
+            <div class="skill-card">Basic SQL</div>
+            <div class="skill-card">Git & GitHub</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p>A fully responsive personal resume and portfolio website built from scratch using semantic HTML5, CSS3, and JavaScript.</p>
+                <a href="#" class="project-link">View Code &rarr;</a>
+            </div>
+            <div class="project-card">
+                <h3>College Event Landing Page</h3>
+                <p>Designed an informative event webpage with schedule tables, registration layout, and mobile-friendly design.</p>
+                <a href="#" class="project-link">View Code &rarr;</a>
+            </div>
+            <div class="project-card">
+                <h3>Student Registration Form</h3>
+                <p>A clean, accessible UI form with custom styling, input validations, and structured layout.</p>
+                <a href="#" class="project-link">View Code &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-container">
+            <p>Have a job opportunity or want to connect? Send me a message!</p>
+            
+            <form action="https://formsubmit.co/shrishtij946@gmail.com" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn primary-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Shrishti Jain. Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
