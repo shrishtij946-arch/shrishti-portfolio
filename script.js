@@ -1,52 +1,46 @@
-// Dark Mode Toggle
-const themeBtn = document.getElementById('theme-toggle');
+alert("JavaScript Connected!");
 
-if (themeBtn) {
-    themeBtn.addEventListener('click', function () {
-        document.body.classList.toggle('dark-theme');
-    });
-}
+const themeBtn = document.getElementById("theme-toggle");
 
-// Typing Animation
+themeBtn.addEventListener("click", function () {
+    document.body.classList.toggle("dark-theme");
+});
+
 const roles = [
     "Aspiring Web Developer",
     "CSE Diploma Graduate",
     "Frontend Learner"
 ];
 
-const typingText = document.getElementById('typing-text');
+const typingText = document.getElementById("typing-text");
 
-if (typingText) {
-    let roleIndex = 0;
-    let charIndex = 0;
-    let deleting = false;
+let roleIndex = 0;
+let charIndex = 0;
+let deleting = false;
 
-    function typeEffect() {
-        const currentRole = roles[roleIndex];
+function typeEffect() {
+    let currentRole = roles[roleIndex];
 
-        if (!deleting) {
-            typingText.textContent =
-                currentRole.substring(0, charIndex + 1);
-            charIndex++;
+    if (!deleting) {
+        typingText.textContent = currentRole.substring(0, charIndex + 1);
+        charIndex++;
 
-            if (charIndex === currentRole.length) {
-                deleting = true;
-                setTimeout(typeEffect, 1200);
-                return;
-            }
-        } else {
-            typingText.textContent =
-                currentRole.substring(0, charIndex - 1);
-            charIndex--;
-
-            if (charIndex === 0) {
-                deleting = false;
-                roleIndex = (roleIndex + 1) % roles.length;
-            }
+        if (charIndex === currentRole.length) {
+            deleting = true;
+            setTimeout(typeEffect, 1200);
+            return;
         }
+    } else {
+        typingText.textContent = currentRole.substring(0, charIndex - 1);
+        charIndex--;
 
-        setTimeout(typeEffect, deleting ? 50 : 100);
+        if (charIndex === 0) {
+            deleting = false;
+            roleIndex = (roleIndex + 1) % roles.length;
+        }
     }
 
-    typeEffect();
+    setTimeout(typeEffect, deleting ? 50 : 100);
 }
+
+typeEffect();
