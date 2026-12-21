@@ -300,3 +300,88 @@ body.dark-theme .project-card {
     border-color: #334155;
     color: #f8fafc;
 }
+/* Education Section Styling */
+
+#education .project-card {
+    background: linear-gradient(135deg, #1e1b4b, #312e81);
+    border: 1px solid #a78bfa;
+    border-radius: 18px;
+    padding: 25px;
+    color: #f8fafc;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 20px rgba(167, 139, 250, 0.15);
+}
+
+#education .project-card:hover {
+    transform: translateY(-8px);
+    border-color: #f472b6;
+    box-shadow: 0 10px 25px rgba(244, 114, 182, 0.25);
+}
+
+#education .project-card h3 {
+    color: #f9a8d4;
+    margin-bottom: 15px;
+}
+
+#education .project-card p {
+    color: #e0e7ff;
+    line-height: 1.7;
+}
+
+#education .section-title {
+    color: #c084fc;
+}
+/* About Section Styling */
+
+#about .about-container {
+    background: linear-gradient(135deg, #1e1b4b, #312e81);
+    border: 1px solid #a78bfa;
+    border-radius: 18px;
+    padding: 30px;
+    color: #e0e7ff;
+    line-height: 1.8;
+    box-shadow: 0 5px 20px rgba(167, 139, 250, 0.15);
+    transition: 0.3s ease;
+}
+
+#about .about-container:hover {
+    border-color: #f472b6;
+    transform: translateY(-5px);
+}
+
+#about .about-container h3 {
+    color: #f9a8d4;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+#about .about-container p {
+    margin-bottom: 12px;
+}
+/* Skills Section Styling */
+
+#skills .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+#skills .skill-card {
+    background: linear-gradient(135deg, #1e1b4b, #312e81);
+    color: #f9a8d4;
+    border: 1px solid #a78bfa;
+    border-radius: 15px;
+    padding: 25px 15px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(167, 139, 250, 0.15);
+}
+
+#skills .skill-card:hover {
+    transform: translateY(-7px);
+    background: linear-gradient(135deg, #831843, #4c1d95);
+    border-color: #f472b6;
+    color: white;
+}
